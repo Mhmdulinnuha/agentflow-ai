@@ -19,3 +19,6 @@ class WorkspaceMemberResponse(BaseModel):
     joined_at:datetime
     
     model_config = ConfigDict(from_attributes=True)
+    
+class WorkspaceMemberUpdate(BaseModel):
+    role: Literal["admin", "member"]
