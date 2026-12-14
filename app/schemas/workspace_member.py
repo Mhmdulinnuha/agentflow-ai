@@ -20,5 +20,5 @@ class WorkspaceMemberResponse(BaseModel):
     
     model_config = ConfigDict(from_attributes=True)
     
-class WorkspaceMemberUpdate(BaseModel):
+class WorkspaceMemberRoleUpdate(BaseModel):
     role: Literal["admin", "member"]

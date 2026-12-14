@@ -11,7 +11,7 @@ from app.schemas.workspace_member import (
     WorkspaceMemberRoleUpdate,
 )
 
-from app.services import workspace_member_service
+from app.services import workspace_service_member
 
 
 router = APIRouter(
